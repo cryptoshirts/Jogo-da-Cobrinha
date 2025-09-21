@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Cobrinha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Jogo da Cobrinha</h1>
+        <div class="game-info">
+            <div class="score">
+                <span>Pontuação: </span>
+                <span id="score">0</span>
+            </div>
+            <div class="high-score">
+                <span>Melhor: </span>
+                <span id="high-score">0</span>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        <div class="controls">
+            <p>Use as setas do teclado para controlar a cobra</p>
+            <button id="restartBtn">Reiniciar Jogo</button>
+        </div>
+        <div id="gameOver" class="game-over hidden">
+            <h2>Game Over!</h2>
+            <p>Sua pontuação: <span id="finalScore">0</span></p>
+            <button id="playAgainBtn">Jogar Novamente</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
